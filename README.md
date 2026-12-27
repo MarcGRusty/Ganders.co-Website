@@ -90,7 +90,7 @@ npx wrangler secret put GEMINI_API_KEY
 npm run deploy
 ```
 
-Then open `https://<your-worker>.workers.dev/admin` and sign in. To use ganders.co, add it as a Custom Domain on the Worker in the Cloudflare dashboard (Workers and Pages, ganders-co, Settings, Domains and Routes).
+Then open `https://<your-worker>.workers.dev/admin` and sign in. The GitHub deploy attaches ganders.co, www., studio. and admin. to the Worker. To leave the main domain out, set the repository variable `USE_MAIN_DOMAIN` to `false`.
 
 ### Local development
 
