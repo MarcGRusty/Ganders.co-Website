@@ -129,7 +129,7 @@ export const DEFAULT_SETTINGS: SiteSettings = {
     now: ['Building across several ventures', 'Writing about business and technology', 'Based in Aotearoa New Zealand'],
     storyTitle: 'The short version',
     storyBody:
-      '<p>Replace this with your story. Where you started, the turn that changed things, and what you are working toward now. Keep it in your own words, the way you would tell it over coffee.</p><p>Everything on this page is editable from the admin area, including this text.</p>',
+      '<p>I run two companies in New Zealand: one keeps businesses secure, the other keeps their devices working. My background is in security operations, identity and cloud, and I like practical fixes explained in plain English.</p>',
     storyQuote: 'Build the thing you wish already existed.',
     venturesTitle: 'Ventures',
     venturesIntro: 'The companies I have started, run, or back. Each one opens in a new tab.',
